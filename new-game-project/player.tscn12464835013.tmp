@@ -1,0 +1,225 @@
+[gd_scene format=3 uid="uid://ckudr8chj1kgo"]
+
+[ext_resource type="Script" uid="uid://bss4mgihbqfdc" path="res://character_body_2d.gd" id="1_i3pqv"]
+[ext_resource type="Texture2D" uid="uid://0hhgo3abm42s" path="res://karaktermini.png" id="2_2hs0m"]
+[ext_resource type="Texture2D" uid="uid://cyrc4abjef3gx" path="res://Frame 2.png" id="3_hqtel"]
+[ext_resource type="Texture2D" path="res://maps 2.png" id="4_hqtel"]
+[ext_resource type="Texture2D" uid="uid://yyu4ntgk2b5j" path="res://map 3 nih.png" id="5_2hs0m"]
+[ext_resource type="Texture2D" uid="uid://c7vyjwuhvrckf" path="res://Frame 4.png" id="6_1jxqw"]
+[ext_resource type="PackedScene" uid="uid://qpiur157tqvh" path="res://kill_zone.tscn" id="6_2hs0m"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_onrkg"]
+radius = 11.0
+height = 48.0
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_1jxqw"]
+
+[node name="Node2D" type="Node2D" unique_id=1208437018]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=608967964]
+position = Vector2(2462, 233)
+script = ExtResource("1_i3pqv")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=245656825]
+texture = ExtResource("2_2hs0m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1351172747]
+shape = SubResource("CapsuleShape2D_onrkg")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=199601687]
+position = Vector2(6, -2)
+limit_left = 0
+limit_top = -500
+limit_bottom = 720
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1434442551]
+position = Vector2(581, 288)
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=6065514]
+texture = ExtResource("3_hqtel")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1442328987]
+position = Vector2(-3, 0)
+polygon = PackedVector2Array(540, 360, 540, -137, 139, -137, 139, -136, 138, -136, 138, -135, 137, -135, 137, 360)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1117279366]
+polygon = PackedVector2Array(38, -2, -165, -4, -165, -1, -167, 360, 38, 360)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=2061505752]
+polygon = PackedVector2Array(-281, 41, -540, 41, -540, 360, -279, 360, -279, 43, -280, 43, -280, 42, -281, 42)
+
+[node name="Sprite2D2" type="Sprite2D" parent="StaticBody2D" unique_id=1713540842]
+position = Vector2(1112, 13)
+texture = ExtResource("4_hqtel")
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=329545954]
+position = Vector2(1112, 10)
+polygon = PackedVector2Array(-330, -4, -540, -4, -540, 51.899994, -331, 50, -327.9, 50, -330, -1.1000061)
+
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=60693720]
+position = Vector2(1112, 10)
+polygon = PackedVector2Array(242, 36.100006, 176, 33.899994, 176, 37, 174, 360, 242, 360)
+
+[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=448411690]
+position = Vector2(1112, 10)
+polygon = PackedVector2Array(359, 36.100006, 293, 33.899994, 293, 37, 291, 360, 359, 360)
+
+[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=341196443]
+position = Vector2(1112, 10)
+polygon = PackedVector2Array(540, 360, 540, 34, 417, 34, 417, 35, 416, 35, 416, 36, 415, 36, 415, 360)
+
+[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1647476383]
+position = Vector2(1112, 10)
+polygon = PackedVector2Array(-181, 84.100006, -250, 81.899994, -250, 85, -252, 360, -181, 360)
+
+[node name="CollisionPolygon2D9" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1830489455]
+position = Vector2(1112, 10)
+polygon = PackedVector2Array(-28, 84.100006, -97, 81.899994, -97, 85, -99, 360, -28, 360)
+
+[node name="CollisionPolygon2D10" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1078100803]
+position = Vector2(1112, 10)
+polygon = PackedVector2Array(118, 84.100006, 49, 81.899994, 49, 85, 47, 360, 118, 360)
+
+[node name="Sprite2D3" type="Sprite2D" parent="StaticBody2D" unique_id=399741699]
+position = Vector2(2230, 17)
+texture = ExtResource("5_2hs0m")
+
+[node name="CollisionPolygon2D11" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1914582229]
+position = Vector2(2230, 17)
+polygon = PackedVector2Array(41, -165, 41, -145, 125, -147, 128.29999, -147, 126, -162.3, 126, -165)
+
+[node name="CollisionPolygon2D12" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1545762582]
+position = Vector2(2230, 17)
+polygon = PackedVector2Array(-107, -107, -107, -87, -23, -89, -19.700012, -89, -22, -104.3, -22, -107)
+
+[node name="CollisionPolygon2D13" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=370813440]
+position = Vector2(2230, 17)
+polygon = PackedVector2Array(212, -95, 212, -75, 296, -77, 299.3, -77, 297, -92.29999, 297, -95)
+
+[node name="CollisionPolygon2D14" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1183051781]
+position = Vector2(2230, 17)
+polygon = PackedVector2Array(-305, -14.899994, -377, -17.100006, -377, -15.299988, -379, -14.200012, -379, 360, -305, 360, -305, 311.90002, -157, 310, -153.70001, 310, -156.20001, 290, -305, 290)
+
+[node name="CollisionPolygon2D15" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1071454263]
+position = Vector2(2230, 17)
+polygon = PackedVector2Array(-60, 6, -60, 26, 24, 24, 27.299988, 24, 25, 8.700012, 25, 6)
+
+[node name="CollisionPolygon2D16" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1478579792]
+position = Vector2(2230, 17)
+polygon = PackedVector2Array(-467, 34, -540, 34, -540, 79, -467.9, 77, -464.9, 77, -467, 36.899994)
+
+[node name="CollisionPolygon2D17" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=532477607]
+position = Vector2(2230, 17)
+polygon = PackedVector2Array(540, 360, 540, 34, 417, 34, 417, 35, 416, 35, 416, 36, 415, 36, 415, 360)
+
+[node name="CollisionPolygon2D18" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=410164633]
+position = Vector2(2230, 17)
+polygon = PackedVector2Array(100, 41, 100, 61, 184, 59, 187.29999, 59, 185, 43.700012, 185, 41)
+
+[node name="CollisionPolygon2D19" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=126686933]
+position = Vector2(2230, 17)
+polygon = PackedVector2Array(238, 103, 238, 123, 322, 121, 325.3, 121, 323, 105.70001, 323, 103)
+
+[node name="CollisionPolygon2D20" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=158408674]
+position = Vector2(2230, 17)
+polygon = PackedVector2Array(12, 184, 12, 205, 96, 203, 99.29999, 203, 97, 186.70001, 97, 184)
+
+[node name="CollisionPolygon2D21" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1327202966]
+position = Vector2(2230, 17)
+polygon = PackedVector2Array(157, 184, 157, 205, 241, 203, 244.29999, 203, 242, 186.70001, 242, 184)
+
+[node name="CollisionPolygon2D22" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=217500894]
+position = Vector2(2230, 17)
+polygon = PackedVector2Array(-131, 232, -131, 254, -33, 252, -29.700012, 252, -32, 234.70001, -32, 232)
+
+[node name="Sprite2D4" type="Sprite2D" parent="StaticBody2D" unique_id=1945981631]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+texture = ExtResource("6_1jxqw")
+
+[node name="CollisionPolygon2D23" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1033348837]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(360, -460, 360, -485, 218, -485, 218, -460)
+
+[node name="CollisionPolygon2D24" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1581578148]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(23, -411, 23, -386, 118, -388, 121.20001, -388, 119, -408.2, 119, -411)
+
+[node name="CollisionPolygon2D25" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1985822528]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(161, -327, 161, -302, 256, -304, 259.2, -304, 257, -324.2, 257, -327)
+
+[node name="CollisionPolygon2D26" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1605774369]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(360, -218, 360, -243, 299, -243, 299, -218)
+
+[node name="CollisionPolygon2D27" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=785215907]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(158, -169, 158, -144, 253, -146, 256.2, -146, 254, -166.20001, 254, -169)
+
+[node name="CollisionPolygon2D28" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1480966348]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(17, -95, 17, -70, 112, -72, 115.20001, -72, 113, -92.20001, 113, -95)
+
+[node name="CollisionPolygon2D29" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=580874300]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(-124, -21, -124, 4, -29, 2, -25.799988, 2, -28, -18.200012, -28, -21)
+
+[node name="CollisionPolygon2D30" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1453390700]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(-265, 53, -265, 78, -170, 76, -166.8, 76, -169, 55.799988, -169, 53)
+
+[node name="CollisionPolygon2D31" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1676928590]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(-119, 123, -119, 148, -24, 146, -20.799988, 146, -23, 125.79999, -23, 123)
+
+[node name="CollisionPolygon2D32" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=585271262]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(18, 180, 18, 205, 113, 203, 116.20001, 203, 114, 182.79999, 114, 180)
+
+[node name="CollisionPolygon2D33" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=557962150]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(161, 241, 161, 266, 256, 264, 259.2, 264, 257, 243.79999, 257, 241)
+
+[node name="CollisionPolygon2D34" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=303863206]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(253, 342, 253, 367, 348, 365, 351.2, 365, 349, 344.8, 349, 342)
+
+[node name="CollisionPolygon2D35" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=903158826]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(-129, 386, -129, 411, -34, 409, -30.799988, 409, -33, 388.8, -33, 386)
+
+[node name="CollisionPolygon2D36" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=914928221]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(79, 386, 79, 411, 174, 409, 177.20001, 409, 175, 388.8, 175, 386)
+
+[node name="CollisionPolygon2D37" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=919714048]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(-241, 455, -241, 480, -146, 478, -142.8, 478, -145, 457.8, -145, 455)
+
+[node name="CollisionPolygon2D38" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1411077814]
+position = Vector2(3070.0002, -58.99994)
+scale = Vector2(0.8041667, 0.8277778)
+polygon = PackedVector2Array(-266, 512, -360, 512, -360, 536.9, -267, 535, -263.8, 535, -266, 514.80005)
+
+[node name="kill_zone" parent="." unique_id=297382527 instance=ExtResource("6_2hs0m")]
+position = Vector2(215, 758)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="kill_zone" unique_id=1648211379]
+position = Vector2(0, -133)
+shape = SubResource("WorldBoundaryShape2D_1jxqw")
